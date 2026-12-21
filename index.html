@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sign in to your portfolio workspace."
+    />
+    <meta name="theme-color" content="#f5f4f0" />
+    <title>Sign in — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="welcome-panel" aria-label="Portfolio introduction">
+        <a class="brand" href="./" aria-label="Portfolio home">
+          <span class="brand-mark" aria-hidden="true">p.</span>
+          <span>portfolio</span>
+        </a>
+
+        <div class="welcome-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR CREATIVE SPACE</span>
+          <h1>Make room<br />for what’s <span>next.</span></h1>
+          <p>A little space to collect your ideas, your work, and everything you’re becoming.</p>
+        </div>
+
+        <div class="artwork" aria-hidden="true">
+          <div class="artwork-orbit orbit-one"></div>
+          <div class="artwork-orbit orbit-two"></div>
+          <div class="artwork-sun"></div>
+          <div class="artwork-card">
+            <span class="artwork-card-label">FIELD NOTES&nbsp; / &nbsp;NO. 08</span>
+            <span class="artwork-card-title">Ideas take<br />their own shape.</span>
+            <span class="artwork-card-line"></span>
+            <span class="artwork-card-caption">A practice in noticing.</span>
+          </div>
+          <span class="artwork-star star-one">✳</span>
+          <span class="artwork-star star-two">✳</span>
+        </div>
+
+        <p class="panel-footer">A home for your point of view.</p>
+      </section>
+
+      <section class="form-panel" aria-labelledby="login-title">
+        <div class="login-card">
+          <div class="mobile-brand" aria-hidden="true">
+            <span class="brand-mark">p.</span>
+            <span>portfolio</span>
+          </div>
+          <div class="form-heading">
+            <span class="form-kicker">WELCOME BACK</span>
+            <h2 id="login-title">Sign in to your space</h2>
+            <p>Pick up right where your ideas left off.</p>
+          </div>
+
+          <form id="login-form">
+            <label for="email">Email address</label>
+            <div class="input-wrap">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="2.5" y="4" width="15" height="12" rx="2"></rect>
+                <path d="m3.5 5.5 6.5 5 6.5-5"></path>
+              </svg>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="password-label-row">
+              <label for="password">Password</label>
+              <button class="text-button" id="forgot-password" type="button">
+                Forgot password?
+              </button>
+            </div>
+            <div class="input-wrap">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <rect x="3.5" y="8.5" width="13" height="9" rx="2"></rect>
+                <path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5"></path>
+                <path d="M10 12v2"></path>
+              </svg>
+              <input
+                id="password"
+                name="password"
+                type="password"
+                placeholder="At least 8 characters"
+                autocomplete="current-password"
+                minlength="8"
+                required
+              />
+              <button
+                class="password-toggle"
+                id="toggle-password"
+                type="button"
+                aria-label="Show password"
+                aria-pressed="false"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M2.5 10s2.7-5 7.5-5 7.5 5 7.5 5-2.7 5-7.5 5-7.5-5-7.5-5Z"></path>
+                  <circle cx="10" cy="10" r="2"></circle>
+                </svg>
+              </button>
+            </div>
+
+            <label class="remember-option">
+              <input type="checkbox" name="remember" />
+              <span class="custom-checkbox" aria-hidden="true"></span>
+              <span>Keep me signed in</span>
+            </label>
+
+            <button class="submit-button" type="submit">
+              <span>Sign in</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 10h11m-4-4 4 4-4 4"></path>
+              </svg>
+            </button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+
+          <p class="signup-prompt">
+            This page is a preview; authentication is not connected.
+          </p>
+        </div>
+        <p class="form-footer">© <span id="current-year"></span> Portfolio. Made with intention.</p>
+      </section>
+    </main>
+  </body>
+</html>
